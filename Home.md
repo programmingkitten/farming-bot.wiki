@@ -2,6 +2,7 @@
 _The bot is still in development and there is not an interface so you will need to setup things manually
 In a couple days/weeks there will be an app which will make setting up the bot very easy. If you can't wait until then here's how to do it manually
 _ *
+*
 `pytesseract.pytesseract.tesseract_cmd = "C:/Program Files/Tesseract-OCR/tesseract.exe"`
 Install tesseract from here https://github.com/UB-Mannheim/tesseract/wiki
 **Tesseract is a python library that can extract text from an image. The bot screenshots the coords that are very 
@@ -13,7 +14,7 @@ farmPoints = {
     'backward': 47
 }` where backward is the start of your farm and forward the end of your farm. This requires the Z coordinate.
 _If your farm is in the x coordinate when going straight change_ `coordType == 'z'` to 'x'
- **
+ ***
 
 
 **_Version 1 features_**
