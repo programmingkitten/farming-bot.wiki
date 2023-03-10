@@ -14,4 +14,4 @@
 -> If the bot gets frozen by admin the bot will detect that its unable to move and disconnect
 Expect the update in a couple days!
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/o8hi00dftEM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+https://user-images.githubusercontent.com/103516938/224353241-a8e62b9f-8b72-4b79-bc0e-f655d074255f.mp4
