@@ -14,7 +14,7 @@ farmPoints = {
     'forward': -142,
     'backward': 47
 }` where backward is the start of your farm and forward the end of your farm. This requires the Z coordinate.
-_If your farm is in the x coordinate when going straight change_ `coordType == 'z'` to 'x'
+_If your farm is in the x coordinate when going straight change_ `coordType == 'z'` to 'x'. Then just launch minecraft with the badlion client and enable coords, make the game to windowed pressed the minimize icon and enjoy
  
 
 
