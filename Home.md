@@ -1,10 +1,10 @@
 * **How to use**
 _The bot is still in development and there is not an interface so you will need to setup things manually
 In a couple days/weeks there will be an app which will make setting up the bot very easy. If you can't wait until then here's how to do it manually
-_ *
+_ 
 
 
-**Tesseract is a python library that can extract text from an image. The bot screenshots the coords that are very 
+* Tesseract is a python library that can extract text from an image. The bot screenshots the coords that are very 
 recognizable because of a client called badlion. Most popular minecraft client. 
 After you install tesseract replace the path to your tesseract path.
 `pytesseract.pytesseract.tesseract_cmd = "C:/Program Files/Tesseract-OCR/tesseract.exe"`
@@ -15,16 +15,16 @@ farmPoints = {
     'backward': 47
 }` where backward is the start of your farm and forward the end of your farm. This requires the Z coordinate.
 _If your farm is in the x coordinate when going straight change_ `coordType == 'z'` to 'x'
- ***
+ 
 
 
-**_Version 1 features_**
+* **_Version 1 features_**
 
 -> Change directions
 -> Farm endless plots
 -> Move mouse to correct position
 
-### Version 2 update
+* ### Version 2 update
 
 -> Version 2 will have the following features:
 -> Reaching the end of the farm the bot will go to the starting of it
